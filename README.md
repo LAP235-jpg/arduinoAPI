@@ -5,7 +5,7 @@ Exibição da temperatura atual.
 Exibição da data atual.
 Exibição da hora em tempo real.
 Comunicação entre Python e Arduino através da porta serial.
-Atualização automática das informações.
+  Atualização automática das informações.
 Tecnologias Utilizadas
 Python 
 Arduino 
